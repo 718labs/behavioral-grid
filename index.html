@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behavioral Grid — Stories, Structured</title>
+<meta name="description" content="Behavioral interview prep workshop: story inventory with coverage matrix, STAR builder, timed practice with recording, and company lenses. Everything stays in your browser.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEfUlEQVR4nMWXP4xUVRTGf+fe9+b/7M4MRDRBEkOClGBiQUElRo0Bi7Ww0IJYYNxYSTQ2dsbCQhMaCv8lxAbIFjZEo1ihQWPciAFUIGoMYQWWGXZndnbm3nss3uzu/N1d2E34kpk389599/vud+45914plrcpDxDmQZIDRKMeyPLXJkBhlM1DBVgrOK94tznRsVaIrOD9YH8DAoxA9a5jrGAplyI0cP9OKIiB2rynetcxXrCEPg09AoyBeiPw0oEy7xzexkPliOB1I/wYK/x3x/H+ZzOc/q5KPmcIYaWNLGWBNcJc3fPUk0W+OrYTdUqrHRDZ2ERQVVKxQSLhmTeu8u1PcxTzFt+xossBRRUmJ7YASq3uiK1h9PRZPxZajtJ4xOTEFr75ca6nz2UBShKvfMagIXFkg4NfhjWChqRvMb1DGpiEPtBDHLpKhSF03e9Fd0FRXfknEjrXpO9+DAjoJleEnJkHBCHQDDkUQYEMEEkyFqfCIkvJosTxHEoSPu/yLI15mKMjC5FiSMsC5+af5czdQ+zJTvNC6XOcRqQF/vCGTxYzALyabrLLBpoKVjxXLh3h9sweduz8koe3f4332VE0IwSoIS11/m7t4tjNd2mrMN3YS8ne4sDYaebDOO81s1z0FoAbajieXSCTqvHP1Re5PH2YKILa7B7yxb/IFf4EzQ+lGrEWCEY89VCkGYS88QSg5isYCbRUqKqQFSUrSlWFlkrybLGSjCz2OCe0W0XEeEZVs+ECxNMMOXZnppkonQQa7C+c58DYFA1foGwck+kmFVEqokymm5Sto9kusP2xKR7ZcR5osHP3Scpbp3EuB+LvIQQAKF4jXq58xPPjXzBmqyjgNKapynNxi31RG4CSKA0VBEuUmmfvvrdoLZZIZ27ifYbVaskqApIsWNA8RVujrXFiTqezugpLU6uu0rFS0RCjQJyq4Vy+k4b3KQCS3HcaLROv3Aff9btbNoBqtFwDVkOvAE1yNShoF18/+cr91bDyjmrSpwgDZiyLF4QQ4NTZGiZnsEbwQQmhV0w/ltqM+vigWCOYnOHU2RohJFwDDvigFPKGE2dm2b0jzZGJrRTTSeFuO6Xd1p4hqyYWFAt2sC732dRYVD78eIYTZ2Yp5M3ySghdy3GnLQrM1QN7H8/y6LaYatVz+FCFVw5WaMx7rBFCUOLYkEoJbx+7zs+XF8hkDKF/t6FgI+H6zTa//L5AMW/oj0LU1x6AUtHy27UmF642cQ3H/icK2FhQTZxKpwzNtvL6B//y6dQtTGcF7Y/UElkcCaVisgfobzM0C3xQcmkhjgx32ko6JaDgPIzlDbV64NDRa3w/XaeyNe7Z4QyDqvbYvqYASGatD8mLqhCcUsgl5AffvMYPF+pUKhHtDW5c13UucF4xecvMbJuDRzvkpY2TwzoKEUHZMm65eKnB069dYabqKI9vDvmaAoJCnDGc+7XO8anb3Jh1jBctbsj+/n4ha50NRWBhUYkspGJZc8LdK9YMgSrk0kkx3mzydQkABk4zm4kHfjr+H2oLB/y3Eh7pAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" type="image/png" href="data:image/png;base64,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">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1><span class="logo" aria-hidden="true"></span>Behavioral Grid</h1>
+    <p class="tag">The round people fail by rambling — fixed with structure and reps. Inventory your stories, build them in STAR, practice against the clock.</p>
+    <p class="privacy">🔒 Private by design: stories, scores, and recordings never leave this browser. No account, no upload, no tracking.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <button class="tab active" data-tab="inventory">📚 Story Inventory</button>
+    <button class="tab" data-tab="star">⭐ STAR Builder</button>
+    <button class="tab" data-tab="practice">🎙 Practice</button>
+    <button class="tab" data-tab="lenses">🏢 Company Lenses</button>
+    <button class="tab" data-tab="data">💾 Your Data</button>
+  </nav>
+
+  <!-- 1 INVENTORY -->
+  <section id="panel-inventory" class="panel">
+    <div class="layout">
+      <div>
+        <div class="card">
+          <h2>Your stories</h2>
+          <p class="muted">Every career story you could tell, tagged by the themes it proves. Most people discover they have six achievement stories and zero failure stories — the matrix on the right shows it instantly.</p>
+          <div id="story-list"></div>
+          <button class="ctl primary wide" id="add-story">＋ Add a story</button>
+        </div>
+        <div class="card" id="story-form-card" hidden>
+          <h3 id="form-title">New story</h3>
+          <label>Title <input id="f-title" type="text" placeholder="e.g. Migrated checkout to React under deadline"></label>
+          <div class="row2">
+            <label>Company / context <input id="f-context" type="text" placeholder="e.g. TravelCo, payments team"></label>
+            <label>Year <input id="f-year" type="text" inputmode="numeric" placeholder="2024"></label>
+          </div>
+          <p class="label">Themes this story proves</p>
+          <div id="f-themes" class="chips"></div>
+          <div class="controls">
+            <button class="ctl primary" id="save-story">Save story</button>
+            <button class="ctl" id="cancel-story">Cancel</button>
+            <button class="ctl danger" id="delete-story" hidden>Delete</button>
+          </div>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="card">
+          <h3>Coverage matrix</h3>
+          <p class="muted small">Themes interviewers probe, and how many of your stories cover each. <span class="gap-key">Amber = gap</span> — that's the question that will catch you improvising.</p>
+          <div id="coverage"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 2 STAR -->
+  <section id="panel-star" class="panel" hidden>
+    <div class="layout">
+      <div>
+        <div class="card">
+          <h2>STAR builder</h2>
+          <label>Story
+            <select id="star-select"></select>
+          </label>
+          <div id="star-fields"></div>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="card">
+          <h3>Shape check</h3>
+          <div id="star-stats"></div>
+          <div class="controls col">
+            <button class="ctl primary wide" id="export-md">⬇ Download cheat sheet (.md)</button>
+            <button class="ctl wide" id="copy-md">📋 Copy cheat sheet</button>
+          </div>
+          <p class="muted small">Autosaves as you type. A good spoken answer runs 2–3 minutes — roughly 300–450 words, with Action the biggest slice.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 3 PRACTICE -->
+  <section id="panel-practice" class="panel" hidden>
+    <div class="layout">
+      <div>
+        <div class="card">
+          <h2>Practice</h2>
+          <div class="controls">
+            <select id="q-theme" aria-label="Question theme"></select>
+            <button class="ctl primary" id="new-question">🎲 New question</button>
+          </div>
+          <p id="question" class="question">Pick a theme or hit New question, then answer out loud. Out loud matters — silent rehearsal lies to you.</p>
+          <p id="q-meta" class="muted small"></p>
+          <div class="timer-wrap">
+            <div id="timer" class="timer">0:00</div>
+            <div class="timer-zones"><span class="z-early">under 1:30 · too thin</span><span class="z-good">2:00–3:00 · sweet spot</span><span class="z-long">over 3:30 · rambling</span></div>
+          </div>
+          <div class="controls">
+            <button class="ctl primary" id="timer-toggle">▶ Start timer</button>
+            <button class="ctl" id="timer-reset">Reset</button>
+            <button class="ctl" id="record-toggle">● Record</button>
+          </div>
+          <p id="record-note" class="muted small">Recording is optional and stays on this device (blob only, never uploaded).</p>
+          <audio id="playback" controls hidden></audio>
+          <div id="followups" hidden>
+            <h3>Follow-ups an interviewer would ask</h3>
+            <ul id="followup-list"></ul>
+          </div>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="card">
+          <h3>Self-score</h3>
+          <div id="rubric"></div>
+          <button class="ctl primary wide" id="save-score">Save session</button>
+          <h3>History</h3>
+          <div id="history"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 4 LENSES -->
+  <section id="panel-lenses" class="panel" hidden>
+    <div class="card">
+      <h2>Company lenses</h2>
+      <p class="muted">The same stories, reframed. Each principle is auto-matched from your story themes — tap a principle to manually assign or unassign stories. Uncovered principles are your prep list.</p>
+      <div class="tabs sub" id="lens-tabs">
+        <button class="tab active" data-lens="amazon">Amazon · 16 Leadership Principles</button>
+        <button class="tab" data-lens="google">Google</button>
+        <button class="tab" data-lens="meta">Meta</button>
+      </div>
+      <div id="lens-body"></div>
+    </div>
+  </section>
+
+  <!-- 5 DATA -->
+  <section id="panel-data" class="panel" hidden>
+    <div class="card">
+      <h2>Your data</h2>
+      <p class="muted">Everything lives in this browser's local storage. Export a backup before switching devices or clearing site data; import restores it.</p>
+      <div class="controls col">
+        <button class="ctl primary wide" id="export-json">⬇ Export all data (JSON)</button>
+        <label class="ctl wide file-btn">⬆ Import data (JSON)<input id="import-json" type="file" accept="application/json" hidden></label>
+        <button class="ctl danger wide" id="wipe">Delete everything</button>
+      </div>
+      <p id="data-note" class="muted small"></p>
+    </div>
+    <div class="card">
+      <h3>How to use this</h3>
+      <ol class="how">
+        <li><b>Inventory</b> every story you have; fix the amber gaps first.</li>
+        <li><b>Build</b> each story in STAR until the shape check is green.</li>
+        <li><b>Practice</b> out loud against the clock; record, listen, score honestly.</li>
+        <li><b>Check the lens</b> for your target company; cover what's uncovered.</li>
+        <li>Then do a human mock. This workshop prepares you for the real thing — it doesn't replace it.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Behavioral Grid · part of the 718labs interview-prep family with DP Grid, Algo Grid, and Design Grid. Built in Queens. No tracking.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
