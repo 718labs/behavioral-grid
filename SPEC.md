@@ -21,6 +21,7 @@ Behavioral-interview prep workshop. Audience: candidates (incl. Formation fellow
 ## Tech constraints
 - Static site, vanilla JS, no build step, zero external requests.
 - Deploy: GitHub Pages from `main` root under 718labs; relative paths only.
+- Asset cache-busting: `index.html` loads `style.css` and `app.js` with a shared `?v=YYYYMMDD-<short-sha>` query (currently `?v=20261223-2f9e191`). **Bump that version in `index.html` whenever `style.css` or `app.js` changes**, so browsers never serve stale CSS/JS.
 
 ## Privacy / storage (hard rule)
 localStorage only, key `behavioralgrid.v1`. No account, no upload, no tracking, zero external requests. Recordings exist only as in-tab blob URLs. Known persistence limits: clearing site data, per-device, private mode, Safari eviction — JSON export/import is the mitigation. Backend upgrade is Akito's call, pending.
